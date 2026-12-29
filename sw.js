@@ -1,5 +1,5 @@
 /* موسوعة الأحكام — service worker: يعمل التطبيق من غير إنترنت بعد أول فتح */
-const CACHE = 'ahkam-v16';
+const CACHE = 'ahkam-v17';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './archive/index.json', './scc-index.json'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()).catch(() => self.skipWaiting()));
